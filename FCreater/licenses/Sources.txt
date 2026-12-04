@@ -1,0 +1,11 @@
+Source code and notices for the bundled components
+
+DjVuLibre 3.5.30-1 (GPL)
+MSYS2 package: https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-djvulibre
+Corresponding source package: https://mirror.msys2.org/mingw/sources/mingw-w64-djvulibre-3.5.30-1.src.tar.zst
+FCreater application source: the accompanying Visual Studio source archive, including FCreater.sln and the FCreater folder.
+
+libjpeg-turbo: https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-libjpeg-turbo
+GCC runtime: https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-libgcc
+C++ runtime: https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-libstdc++
+Winpthreads: https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-libwinpthread

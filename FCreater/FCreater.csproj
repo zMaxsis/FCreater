@@ -1,0 +1,51 @@
+﻿<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x64</Platform>
+    <ProjectGuid>{FA08D87F-471B-490C-94CF-F46D52678DD7}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>FCreater</AssemblyName>
+    <RootNamespace>FCreater</RootNamespace>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion><GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <ApplicationIcon>Assets\Crest.ico</ApplicationIcon>
+    <ApplicationManifest>Reader.manifest</ApplicationManifest>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize Condition="'$(Configuration)' == 'Release'">true</Optimize>
+    <WinMetadata>$(WINDIR)\System32\WinMetadata</WinMetadata>
+    <DesktopRuntime>$(WINDIR)\Microsoft.NET\Framework64\v4.0.30319</DesktopRuntime>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/>
+    <Reference Include="System.Core"/>
+    <Reference Include="System.Drawing"/>
+    <Reference Include="System.Windows.Forms"/>
+    <Reference Include="System.Numerics"/>
+    <Reference Include="System.Xml"/>
+    <Reference Include="System.Xml.Linq"/>
+    <Reference Include="System.Runtime.WindowsRuntime"><HintPath>$(DesktopRuntime)\System.Runtime.WindowsRuntime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Windows.Data;Windows.Foundation;Windows.Storage;Windows.Graphics;Windows.UI">
+      <HintPath>$(WinMetadata)\%(Identity).winmd</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="SkiaSharp;System.Memory">
+      <HintPath>Dependencies\%(Identity).dll</HintPath><Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="*.cs"/>
+    <EmbeddedResource Include="Assets\Crest.png"><LogicalName>Crest.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Mascot.png"><LogicalName>Mascot.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\English.tsv"><LogicalName>English.tsv</LogicalName></EmbeddedResource>
+    <None Include="App.config;Reader.manifest;Assets\Crest.ico;Native\GpuRenderer.cpp;Native\Dx12Surface.h;Native\Dx11Surface.h"/>
+    <Content Include="Dependencies\*.dll;Dependencies\*.exe">
+      <Link>Dependencies\%(Filename)%(Extension)</Link>
+      <TargetPath>%(Filename)%(Extension)</TargetPath>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="qpdf\**\*;fonts\**\*;licenses\**\*"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

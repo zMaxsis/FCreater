@@ -1,0 +1,10 @@
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.rsuser
+*.VC.db
+*.VC.opendb
+*.djvunotes

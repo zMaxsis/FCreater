@@ -1,0 +1,274 @@
+﻿Чем вам сегодня помочь?	How can I help today?
+Свернуть	Minimize
+Развернуть	Maximize
+Закрыть	Close
+Восстановить размер	Restore window size
+Сохранить · Ctrl+S	Save · Ctrl+S
+Сохранить как DjVu или PDF · Ctrl+Shift+S	Save as DjVu or PDF · Ctrl+Shift+S
+Документ и пометки сохранены    ·    	Document and annotations saved    ·    
+Документ DjVu (*.djvu)|*.djvu|Документ PDF (*.pdf)|*.pdf	DjVu document (*.djvu)|*.djvu|PDF document (*.pdf)|*.pdf
+ — копия	 — copy
+Выберите расширение, соответствующее формату файла.	Choose a file extension that matches the selected format.
+Укажите другой файл или закройте вкладку, которую нужно заменить.	Choose another file or close the tab for the file you want to replace.
+Сохранение документа…	Saving document…
+Сохранение · 	Saving · 
+ из 	 of 
+Сохранено · 	Saved · 
+Истекло время кодирования DjVu.	DjVu encoding timed out.
+Ошибка кодирования DjVu. 	DjVu encoding failed. 
+Графика	Graphics
+Отрисовка страницы	Page rendering
+Адаптивная	Adaptive
+Быстрая	Fast
+Пиксельная	Pixel-perfect
+Кэш страниц	Page cache
+ МБ	 MB
+Не удалось создать графический слой страницы.	Could not create the page graphics layer.
+Не удалось создать буфер области просмотра.	Could not create the viewport buffer.
+Документы PDF (*.pdf)|*.pdf	PDF documents (*.pdf)|*.pdf
+Выберите PDF для объединения	Choose PDFs to merge
+Выберите хотя бы два PDF.	Choose at least two PDF files.
+Объединённый документ.pdf	Merged document.pdf
+Порядок документов	Document order
+↑ Выше	↑ Move up
+↓ Ниже	↓ Move down
+Продолжить	Continue
+Выберите PDF для разделения	Choose a PDF to split
+ — страницы.pdf	 — pages.pdf
+Разделить PDF	Split PDF
+Страницы для нового PDF. Например: 1–3, 5, 8-z	Pages for the new PDF. Example: 1–3, 5, 8-z
+Извлечь страницы	Extract pages
+Укажите номера или диапазоны страниц через запятую.	Enter page numbers or ranges separated by commas.
+Документ PDF (*.pdf)|*.pdf	PDF document (*.pdf)|*.pdf
+Укажите другой файл для результата.	Choose a different output file.
+Распакуйте архив целиком: отсутствует папка qpdf.	Extract the entire archive. The qpdf folder is missing.
+Истекло время обработки PDF.	PDF processing timed out.
+Не удалось обработать PDF. 	Could not process the PDF. 
+Документы PDF и DjVu (*.pdf;*.djvu;*.djv)|*.pdf;*.djvu;*.djv	PDF and DjVu documents (*.pdf;*.djvu;*.djv)|*.pdf;*.djvu;*.djv
+Выберите документ для конвертации	Choose a document to convert
+  ·  страница 	  ·  page 
+Сохранённых закладок пока нет.	You have no saved bookmarks yet.
+Недавно открытых документов пока нет.	You have no recently opened documents yet.
+Закладки	Bookmarks
+История документов	Document history
+Открыть	Open
+Настройки	Settings
+Перетащите документ сюда PDF или DjVu	Drop a PDF or DjVu file here
+Перетащите документ сюда PDF или DjVu. Нажмите, чтобы открыть файл	Drop a PDF or DjVu file here, or click to open a file
+Посмотреть историю  →	View history  →
+Начать общение  →	Start a conversation  →
+Открытые файлы появятся здесь	Opened files will appear here
+Открываю документ…	Opening document…
+Перетащите документ сюда	Drop a document here
+PDF или DjVu	PDF or DjVu
+Добро пожаловать в FCreater	Welcome to FCreater
+Ваше пространство для работы с документами	Your workspace for documents
+Недавние документы	Recent documents
+  ·  Страница 	  ·  Page 
+Помощник FCreater	FCreater Assistant
+Подскажу, как работать с документами	Get help working with your documents
+Персонализация FCreater	FCreater Personalization
+Комбинированный фон	Combined background
+Живые частицы	Animated particles
+Парящие документы	Floating documents
+Инженерная сетка	Engineering grid
+Без анимации	No animation
+Интенсивность эффектов	Effect intensity
+Реакция фона на курсор	Background responds to the cursor
+Анимация маскота	Animate the mascot
+Приостанавливать фон при открытии документа	Pause the background while reading
+Продолжает фоновую анимацию с того же момента после возврата на стартовый экран.	Resumes the animation from the same point when you return home.
+Рекомендуем 65% и комбинированный фон для широкого окна.	For a wide window, try the combined background at 65%.
+Стиль фоновой анимации	Background animation style
+Комбинированный фон объединяет мягкое свечение, парящие документы, тонкую сетку и редкие частицы.	Combines a soft glow, floating documents, a fine grid and subtle particles.
+Регулирует яркость фона. Попробуйте 40% для едва заметного фона или 65% для мягкого свечения.	Adjusts the background brightness. Try 40% for a subtle effect or 65% for a soft glow.
+Применить	Apply
+Отмена	Cancel
+Скопировать настройки для Codex	Copy settings for Codex
+Стиль: 	Style: 
+Интенсивность: 	Intensity: 
+Курсор: 	Cursor response: 
+Маскот: 	Mascot: 
+Пауза при чтении: 	Pause while reading: 
+Настройки скопированы.	Settings copied.
+Буфер обмена занят. Попробуйте ещё раз.	The clipboard is busy. Try again.
+да	yes
+нет	no
+В PDF нет страниц.	The PDF has no pages.
+Неверный размер страницы PDF.	Invalid PDF page size.
+Не удалось прочитать изображение страницы PDF.	Could not read the PDF page image.
+Истекло время ожидания обработки PDF.	Waiting for PDF processing timed out.
+Автоматически	Automatic
+DirectX 10 · совместимость	DirectX 10 · compatibility
+Skia · процессор	Skia · CPU
+Windows · процессор	Windows · CPU
+Рекомендуемый режим. Программа пробует DirectX 12, 11, 10 и Direct2D, затем переключается на процессор.	Recommended. FCreater tries DirectX 12, 11, 10 and Direct2D before switching to CPU rendering.
+Приоритет DirectX 12. При сбое или несовместимости программа выбирает следующий доступный движок.	Prefers DirectX 12. If it fails or is unavailable, FCreater tries another renderer.
+Использует возможности видеокарты уровня DirectX 11. Подходит для систем, где DirectX 12 работает нестабильно.	Uses DirectX 11 graphics features. Try this if DirectX 12 is unstable on your computer.
+Использует Direct3D 11 в режиме возможностей 10_0. Подходит для более старых видеокарт с подходящим драйвером.	Uses Direct3D 11 at feature level 10_0 for older graphics cards with a compatible driver.
+Рисует страницы на процессоре через Skia. Попробуйте этот режим при сбоях видеодрайвера.	Uses Skia to draw pages on the CPU. Try it if your graphics driver has problems.
+Рисует страницы средствами Windows. Запасной режим для систем, где другие варианты дают сбои.	Uses Windows software rendering. Try it if other renderers have problems.
+Настройки FCreater	FCreater Settings
+Графика и ресурсы	Graphics and Resources
+Выберите режим отрисовки или готовый профиль для вашего ПК.	Choose a renderer or a preset for your computer.
+Движок отрисовки	Renderer
+Детализация страницы	Page detail
+Автоматический режим выбирает совместимый движок. DirectX 10 подходит для старых видеокарт, Skia и Windows работают на процессоре.	Automatic selects a compatible renderer. DirectX 10 suits older graphics cards. Skia and Windows run on the CPU.
+Детализация страницы · пиксели	Page detail · pixels
+Предел длинной стороны изображения страницы. Начните с 3840 px. Для мелких PDF-чертежей попробуйте 4800–7680. Крупные страницы также ограничены общим числом пикселей.	Caps the longest side of the rendered page. Start at 3840 px or try 4800–7680 for fine PDF drawings. A total pixel limit also applies.
+Кэш страниц в ОЗУ · МБ	Page cache in RAM · MB
+Хранит недавно показанные страницы. 1024 МБ — отправная точка, 2048 МБ подойдёт при 8–16 ГБ ОЗУ, 4096 МБ — для крупных документов на ПК с запасом памяти.	Stores recently displayed pages. Start at 1024 MB, use 2048 MB on a PC with 8–16 GB of RAM, or 4096 MB when there is plenty of memory.
+Лимит видеопамяти · МБ	Video memory limit · MB
+Ограничивает текстуры и буферы FCreater. Начните с 1024 МБ. Для встроенной графики попробуйте 512 МБ. Это предел для программы, память не выделяется заранее.	Limits FCreater textures and buffers. Try 1024 MB or 512 MB for integrated graphics. Memory is allocated as needed.
+Дисковый кэш · МБ	Disk cache · MB
+Хранит локальные копии файлов для повторного открытия. Обычно достаточно 4096–8192 МБ. Введите 0, чтобы отключить кэш.	Keeps local file copies for faster reopening. 4096–8192 MB is usually enough. Enter 0 to disable the cache.
+Слабый ПК	Low-end PC
+Сбалансированный	Balanced
+Высокая чёткость	High detail
+Персонализация	Personalization
+Проверьте пределы: ОЗУ 96–4096 МБ, видеопамять 128–4096 МБ, диск 0–32768 МБ.	Allowed limits: RAM 96–4096 MB, video memory 128–4096 MB, disk cache 0–32768 MB.
+Фактический движок появится здесь после открытия документа.	Open a document to see which renderer is in use.
+Активный движок  ·  	Active renderer  ·  
+Подсказка: 	Help: 
+Не удалось запустить декодер DjVu.	Could not start the DjVu decoder.
+Не удалось открыть документ.	Could not open the document.
+В документе нет страниц.	The document has no pages.
+Не удалось прочитать данные DjVu.	Could not read the DjVu data.
+Превышено время чтения DjVu.	Reading the DjVu timed out.
+Страница недоступна.	The page is unavailable.
+Неверный размер страницы.	Invalid page size.
+Не удалось подготовить изображение.	Could not prepare the image.
+Не удалось отобразить страницу.	Could not render the page.
+Откройте или перетащите файл DjVu	Open or drop a DjVu file
+FCreater · стартовая страница	FCreater · Home
+Стартовая страница	Home screen
+Открыть…	Open…
+Предыдущая страница	Previous page
+Страница	Page
+Следующая страница	Next page
+По ширине	Fit width
+Спроектировано by FerGet( Артём)	Designed by FerGet (Artyom)
+Карандаш	Pencil
+Ластик	Eraser
+Текст	Text
+Пипетка	Eyedropper
+Маркер	Highlighter
+Линия	Line
+Прямоугольник	Rectangle
+Эллипс	Ellipse
+Треугольник	Triangle
+Ромб	Diamond
+Стрелка	Arrow
+Звезда	Star
+Толщина	Thickness
+Красный	Red
+Другие цвета	More colors
+Отменить последнее действие · Ctrl+Z	Undo last action · Ctrl+Z
+Сохранить страницу в PNG	Save page as PNG
+Документы DjVu и PDF (*.djvu;*.djv;*.pdf)|*.djvu;*.djv;*.pdf|Все файлы (*.*)|*.*	DjVu and PDF documents (*.djvu;*.djv;*.pdf)|*.djvu;*.djv;*.pdf|All files (*.*)|*.*
+Распакуйте архив целиком: файлы DLL должны быть рядом с программой.	Extract the entire archive so the DLL files are beside FCreater.exe.
+из 	of 
+Текст на странице	Text on the page
+Добавить	Add
+Изображение PNG (*.png)|*.png	PNG image (*.png)|*.png
+ — стр. 	 — p. 
+Постранично · колесо меняет страницу	Page turns · wheel changes page
+Прокрутка колёсиком · плавно по странице	Smooth scroll · wheel moves within the page
+Режим колеса мыши	Mouse wheel mode
+Постранично ▾	Page turns ▾
+Прокрутка колёсиком ▾	Smooth scroll ▾
+Открыть файл в новой вкладке	Open a file in a new tab
+Открыть файл в новой вкладке · Ctrl+O	Open a file in a new tab · Ctrl+O
+Закреплённая вкладка	Pinned tab
+Закреплено	Pinned
+Закрыть 	Close 
+Закрыть вкладку	Close tab
+Открепить вкладку	Unpin tab
+Закрепить вкладку	Pin tab
+Цвет вкладки	Tab color
+Без цвета	No color
+Синий	Blue
+Зелёный	Green
+Жёлтый	Yellow
+Фиолетовый	Purple
+Сохранить редактируемые пометки для «	Save editable annotations for «
+Пометки	Annotations
+Пометки FCreater (*.djvunotes)|*.djvunotes	FCreater annotations (*.djvunotes)|*.djvunotes
+Закладка · Ctrl+D	Bookmark · Ctrl+D
+Меню	Menu
+Боковая панель · Ctrl+B	Sidebar · Ctrl+B
+Помощник	Assistant
+Открыть файл…	Open file…
+Объединить PDF…	Merge PDFs…
+Разделить PDF…	Split PDF…
+Конвертация…	Convert…
+Все закладки…	All bookmarks…
+Сохранить как… · Ctrl+Shift+S	Save as… · Ctrl+Shift+S
+Показать всю страницу	Fit entire page
+Ночной режим страницы	Night reading mode
+Полноэкранный режим · F11	Full screen · F11
+Панель рисования	Drawing toolbar
+Настройки…	Settings…
+Копировать текст страницы	Copy page text
+Сохранить PNG…	Save PNG…
+Сохранить пометки…	Save annotations…
+Открыть пометки…	Open annotations…
+Повторить действие · Ctrl+Y	Redo · Ctrl+Y
+Очистить пометки страницы	Clear page annotations
+Помощник · F1	Assistant · F1
+Страницы	Pages
+Недавние файлы	Recent files
+Закладки · 	Bookmarks · 
+Страницы · 	Pages · 
+Страница 	Page 
+На этой странице нет текстового слоя.	This page has no text layer.
+Текст страницы	Page text
+Файл не открыт   ·   Ctrl+O открыть   ·   F1 помощник	No file open   ·   Ctrl+O open   ·   F1 assistant
+Вся страница	Entire page
+% от ширины	% of width
+    ·    Есть несохранённые пометки	    ·    Unsaved annotations
+Очистить все пометки на этой странице?	Clear all annotations on this page?
+Сохранить редактируемые пометки?	Save editable annotations?
+Пометки сделаны для другого документа.	These annotations belong to a different document.
+Неверный номер страницы.	Invalid page number.
+Неизвестный тип пометки.	Unknown annotation type.
+Неверные координаты пометки.	Invalid annotation coordinates.
+Неполная пометка.	Incomplete annotation.
+Помощник 	Assistant 
+Как сохранять пометки?	How do I save annotations?
+Клавиши	Shortcuts
+Какие горячие клавиши?	What keyboard shortcuts are available?
+Спросить	Ask
+Вопрос помощнику	Ask the assistant
+Спросите, как открыть файл, поставить закладку или сохранить пометки.	Ask how to open a file, add a bookmark or save annotations.
+Вы	You
+Ctrl+O — открыть, Ctrl+D — закладка, Ctrl+B — навигация, Ctrl+S — сохранить пометки, Ctrl+Shift+S — сохранить копию в DjVu или PDF. Ctrl+Z и Ctrl+Y — отмена и повтор. F11 — весь экран, F1 — помощник.	Ctrl+O opens a file, Ctrl+D adds a bookmark, Ctrl+B toggles the sidebar and Ctrl+S saves annotations. Ctrl+Shift+S saves a DjVu or PDF copy. Ctrl+Z undoes and Ctrl+Y redoes. F11 opens full screen and F1 opens the assistant.
+Нажмите звезду рядом с меню или Ctrl+D. Откройте вкладку «Закладки» слева. Закладки запоминаются для недавних документов.	Click the star next to the menu or press Ctrl+D. Open Bookmarks in the sidebar. FCreater keeps bookmarks for recent documents.
+Откройте «Меню» → «Копировать текст страницы». Команда использует встроенный текстовый слой текущей страницы.	Choose Menu → Copy page text. This uses the current page’s embedded text layer.
+Нажмите «PNG ↓» для снимка текущей страницы с пометками. Дискета со стрелкой сохраняет весь документ в DjVu или PDF.	Click PNG ↓ to save a snapshot of the current page with annotations. The disk icon with an arrow saves the entire document as DjVu or PDF.
+Ctrl+S сохраняет редактируемые пометки рядом с документом. При повторном открытии они подгрузятся автоматически. Ctrl+Shift+S сохраняет копию документа в DjVu или PDF.	Ctrl+S saves editable annotations beside the document. FCreater loads them automatically when you reopen the file. Ctrl+Shift+S saves a DjVu or PDF copy.
+Выберите карандаш, маркер или фигуру в верхней панели. Рядом находятся толщина и палитра. Чтобы исправить пометку, воспользуйтесь ластиком или Ctrl+Z.	Choose a pencil, highlighter or shape in the drawing toolbar. Thickness and colors are beside the tools. Use the eraser or Ctrl+Z to correct a mark.
+Масштаб меняют кнопки плюс и минус или Ctrl с колёсиком мыши. В «Меню» есть режимы «Показать всю страницу» и «Ночной режим страницы». F11 включает полноэкранный режим, Esc возвращает окно.	Use plus and minus or hold Ctrl and roll the mouse wheel to zoom. The menu has Fit entire page and Night reading mode. Press F11 for full screen or Esc to return.
+Сейчас открыта страница 	You’re on page 
+Введите номер в верхнее поле и нажмите Enter. Можно листать стрелками или выбирать страницы в боковой панели.	Enter a page number in the box at the top and press Enter. You can also use the arrow keys or choose a page in the sidebar.
+Нажмите Ctrl+O и выберите файл DjVu или PDF либо перетащите его в окно. Для недавних файлов программа запоминает последнюю страницу.	Press Ctrl+O to choose a DjVu or PDF file, or drop it into the window. FCreater remembers where you left off in recent documents.
+Могу подсказать, как пользоваться FCreater. Попробуйте «как открыть файл», «как поставить закладку» или «как сохранить пометки».	I can help you use FCreater. Ask how to open a file, add a bookmark or save annotations.
+Открыть документ	Open document
+Рабочий стол	Desktop
+Документы	Documents
+Загрузки	Downloads
+Диски	Drives
+На уровень выше	Up one level
+Путь к папке или файлу	Folder or file path
+Перейти	Go
+Файлы и папки	Files and folders
+Выберите документы одного типа или откройте папку.	Select documents or open a single folder.
+Загружаю папку…	Loading folder…
+Папка пуста или здесь нет подходящих файлов.	This folder has no matching files.
+Выберите файл. Папки открываются двойным щелчком.	Select a file. Double-click to open a folder.
+Не удалось открыть этот путь. Проверьте адрес и права доступа.	Cannot open this path. Check the address and permissions.
+Текущий язык	Current language
+Нажмите Ctrl+Shift+S, чтобы сохранить копию. В окне сохранения выберите PDF или DjVu.	Press Ctrl+Shift+S to save a copy. Choose PDF or DjVu in the Save As dialog.
+Откройте исходный документ, затем выберите «Меню» → «Открыть пометки…» и укажите файл .djvunotes.	Open the original document, then choose Menu → Open annotations… and select the .djvunotes file.
+Язык интерфейса	Interface language
+Закрыть помощника	Close assistant
